@@ -36,9 +36,9 @@
         </div>
 
         <nav class="tarjetas-carta" aria-label="Elige una carta o menú">
-            <a href="#carta"><strong>Carta</strong><span>Tapas, arroces, hamburguesas y postres.</span></a>
+            <a href="#carta"><strong>Carta</strong><span>Elige la carta de día o la carta de noche.</span></a>
             <a href="#carta-vinos"><strong>Carta de vinos</strong><span>Blancos, tintos, rosados y espumosos.</span></a>
-            <a href="#menus-de-grupo"><strong>Menús de grupo</strong><span>Bocatas, degustación y fin de semana.</span><b>A partir de 4 personas</b></a>
+            <a href="#menus-de-grupo"><strong>Menús de grupo</strong><span>Bocadillos, degustación, fin de semana y eventos especiales.</span><b>A partir de 4 personas</b></a>
             <a href="#menu-diario"><strong>Menú diario</strong><span>Menú individual, disponible entre semana.</span></a>
         </nav>
 
@@ -46,282 +46,337 @@
             <section id="carta" class="panel-carta" aria-labelledby="titulo-carta">
                 <h2 id="titulo-carta" tabindex="-1">Carta</h2>
                 <a class="boton-accion volver-cartas" href="#opciones">Ver todas las cartas y menús</a>
-                <p class="descripcion-carta">
-                    Nuestra carta reúne sabores de siempre y propuestas con un toque actual. Descubre nuestras tapas y pregunta por las sugerencias fuera de carta.
-                </p>
+                <nav class="tarjetas-carta" aria-label="Elige el servicio">
+                    <a href="#carta-dia"><strong>Carta de día</strong><span>Tapas, ensaladas, platos y postres. Arroces solo al mediodía.</span></a>
+                    <a href="#carta-noche"><strong>Carta de noche</strong><span>Tapas, ensaladas, hamburguesas, bocatas, platos y postres durante el servicio de noche.</span></a>
+                </nav>
+            </section>
 
-                <nav class="indice-carta" aria-label="Categorías de la carta">
-                    <a class="boton-accion" href="#tapas-frias">Tapas frías</a>
-                    <a class="boton-accion" href="#tapas-calientes">Tapas calientes</a>
-                    <a class="boton-accion" href="#hamburguesas">Hamburguesas</a>
-                    <a class="boton-accion" href="#bocadillos">Bocadillos</a>
-                    <a class="boton-accion" href="#al-plato">Al plato</a>
+            <section id="carta-dia" class="panel-carta" aria-labelledby="titulo-carta-dia">
+                <h2 id="titulo-carta-dia" tabindex="-1">Carta de día</h2>
+                <a class="boton-accion volver-cartas" href="#opciones">Ver todas las cartas y menús</a>
+                <nav class="indice-carta" aria-label="Categorías de la carta de día">
+                    <a class="boton-accion" href="#para-empezar">Para empezar y compartir</a>
+                    <a class="boton-accion" href="#del-mar">Del mar</a>
+                    <a class="boton-accion" href="#de-la-tierra">De la tierra</a>
+                    <a class="boton-accion" href="#ensaladas">Ensaladas</a>
                     <a class="boton-accion" href="#arroces">Arroces</a>
+                    <a class="boton-accion" href="#al-plato">Al plato</a>
                     <a class="boton-accion" href="#postres">Postres</a>
                 </nav>
 
-                <!-- Repite cada li para añadir un plato y cada sección para otra categoría. -->
-
                 <section class="categoria">
-                    <h3 id="tapas-frias" tabindex="-1">Tapas frías</h3>
+                    <h3 id="para-empezar" tabindex="-1">Para empezar y compartir</h3>
                     <ul class="lista-platos">
                         <li class="plato">
                             <div>
-                                <h4>Ensaladilla de Encurtidos</h4>
-                                <p>Nuestra propuesta de la ensaladilla rusa, con encurtidos y ventresca.</p>
+                                <h4>Pan con mantequilla ahumada</h4>
+                                <p class="alergenos"><strong>Alérgenos:</strong> gluten y lácteos</p>
                             </div>
-                            <span class="precio">9&nbsp;€</span>
+                            <span class="precio">1,50&nbsp;€ / ud.</span>
                         </li>
                         <li class="plato">
                             <div>
-                                <h4>Ensaladilla Koreana</h4>
-                                <p>Nuestra mejora de la ensaladilla tradicional. Mantenemos los encurtidos, añadiendo como elemento principal salmón ahumado y un toque picante de mayonesa kimchi.</p>
-                            </div>
-                            <span class="precio">10&nbsp;€</span>
-                        </li>
-                        <li class="plato">
-                            <div>
-                                <h4>Ensaladilla ahumada de pulpo</h4>
-                                <p>Ensaladilla de pulpo con un toque ahumado, acompañada de una crujiente tortita de camarón.</p>
-                            </div>
-                            <span class="precio">12&nbsp;€</span>
-                        </li>
-                        <li class="plato">
-                            <div>
-                                <h4>Tartar de atun</h4>
-                                <p>Atún con encurtidos y un aliño de salsas con notas de soja.</p>
-                            </div>
-                            <span class="precio">14&nbsp;€</span>
-                        </li>
-                        <li class="plato">
-                            <div>
-                                <h4>Steak Tartar</h4>
-                                <p>Tartar de carne coronado con yema de huevo y acompañado de tostitas de pan.</p>
-                            </div>
-                            <span class="precio">12&nbsp;€</span>
-                        </li>
-                        <li class="plato">
-                            <div>
-                                <h4>Hummus de garbanzo</h4>
-                                <p>Cremoso hummus de garbanzo con tomate deshidratado y tostitas de pan.</p>
-                            </div>
-                            <span class="precio">9&nbsp;€</span>
-                        </li>
-                        <li class="plato">
-                            <div>
-                                <h4>Ensalada Cesar</h4>
-                                <p>Mezcla de hojas verdes con pollo crujiente, cebolla frita, parmesano y salsa César.</p>
-                            </div>
-                            <span class="precio">11&nbsp;€</span>
-                        </li>
-                        <li class="plato">
-                            <div>
-                                <h4>Ensalada de pimiento rojo</h4>
-                                <p>Tomate y pimiento rojo asado con ventresca de atún, cebolla tierna, alcaparrones y aceitunas negras.</p>
-                            </div>
-                            <span class="precio">12&nbsp;€</span>
-                        </li>
-                        <li class="plato">
-                            <div>
-                                <h4>Ensalada de bacon</h4>
-                                <p>Lechuga con bacon, parmesano, tomate cherry confitado y dátiles, aliñada con vinagreta de pistacho.</p>
-                            </div>
-                            <span class="precio">12&nbsp;€</span>
-                        </li>
-                        <li class="plato">
-                            <div>
-                                <h4>Ensalada de burrata</h4>
-                                <p>Burrata cremosa con tomate cherry confitado, pesto y aceitunas negras.</p>
-                            </div>
-                            <span class="precio">14&nbsp;€</span>
-                        </li>
-                    </ul>
-                </section>
-
-                <!-- Cada categoría tiene su sección para conservar el espacio entre títulos. -->
-                <section class="categoria">
-                    <h3 id="tapas-calientes" tabindex="-1">Tapas calientes</h3>
-                    <ul class="lista-platos">
-                        <li class="plato">
-                            <div>
-                                <h4>Patatas bravas</h4>
-                                <p>Patatas acompañadas de allioli y nuestra salsa brava, sabrosa y sin picante.</p>
+                                <h4>Nuestras bravas</h4>
+                                <p class="alergenos"><strong>Alérgenos:</strong> gluten y huevo</p>
                             </div>
                             <span class="precio">7&nbsp;€</span>
                         </li>
                         <li class="plato">
                             <div>
-                                <h4>Sepia sucia a la plancha</h4>
-                                <p>Sepia sucia a la plancha con el toque de nuestra salsa Mery.</p>
+                                <h4>Ensaladilla de encurtido</h4>
+                                <p>Con ventresca y mahonesa de piparra.</p>
+                                <p class="alergenos"><strong>Alérgenos:</strong> gluten, pescado y huevo</p>
                             </div>
-                            <span class="precio">13&nbsp;€</span>
+                            <span class="precio">10&nbsp;€</span>
                         </li>
                         <li class="plato">
                             <div>
+                                <h4>Croqueta de pollo a l’ast</h4>
+                                <p class="alergenos"><strong>Alérgenos:</strong> gluten, huevo y dióxido de azufre y sulfitos</p>
+                            </div>
+                            <span class="precio">3&nbsp;€ / ud.</span>
+                        </li>
+                        <li class="plato">
+                            <div>
+                                <h4>Croqueta de puchero</h4>
+                                <p class="alergenos"><strong>Alérgenos:</strong> gluten, huevo y apio</p>
+                            </div>
+                            <span class="precio">3&nbsp;€ / ud.</span>
+                        </li>
+                        <li class="plato">
+                            <div>
+                                <h4>Buñuelo de bacalao</h4>
+                                <p>Con ajoaceite de ajo asado.</p>
+                                <p class="alergenos"><strong>Alérgenos:</strong> gluten, pescado y huevo</p>
+                            </div>
+                            <span class="precio">3&nbsp;€ / ud.</span>
+                        </li>
+                        <li class="plato">
+                            <div>
+                                <h4>Torreznos de Soria</h4>
+                                <p class="alergenos"><strong>Alérgenos:</strong> gluten</p>
+                            </div>
+                            <span class="precio">12&nbsp;€</span>
+                        </li>
+                        <li class="plato">
+                            <div>
+                                <h4>Queso de cabra</h4>
+                                <p>Con mermelada de higo.</p>
+                                <p class="alergenos"><strong>Alérgenos:</strong> gluten y lácteos</p>
+                            </div>
+                            <span class="precio">10&nbsp;€</span>
+                        </li>
+                        <li class="plato">
+                            <div>
+                                <h4>Hummus de boniato asado</h4>
+                                <p class="alergenos">Sin alérgenos</p>
+                            </div>
+                            <span class="precio">9&nbsp;€</span>
+                        </li>
+                    </ul>
+                </section>
+
+                <section class="categoria">
+                    <h3 id="del-mar" tabindex="-1">Del mar</h3>
+                    <ul class="lista-platos">
+                        <li class="plato">
+                            <div>
                                 <h4>Tellinas</h4>
-                                <p>Un bocado delicado con todo el sabor del mar.</p>
+                                <p class="alergenos"><strong>Alérgenos:</strong> moluscos</p>
                             </div>
                             <span class="precio">11&nbsp;€</span>
                         </li>
                         <li class="plato">
                             <div>
-                                <h4>Pulpo</h4>
-                                <p>Pulpo sobre un suave parmentier de patata, con ají amarillo y sobrasada ibérica.</p>
+                                <h4>Sepia sucia a la plancha</h4>
+                                <p>Con mahonesa de sésamo.</p>
+                                <p class="alergenos"><strong>Alérgenos:</strong> moluscos, huevo y granos de sésamo</p>
+                            </div>
+                            <span class="precio">14&nbsp;€</span>
+                        </li>
+                        <li class="plato">
+                            <div>
+                                <h4>Ensaladilla ahumada de pulpo</h4>
+                                <p>Con tortita de camarón.</p>
+                                <p class="alergenos"><strong>Alérgenos:</strong> gluten, moluscos, huevo, pescado, soja, crustáceos, dióxido de azufre y sulfitos, lácteos, granos de sésamo y mostaza</p>
+                            </div>
+                            <span class="precio">12&nbsp;€</span>
+                        </li>
+                        <li class="plato">
+                            <div>
+                                <h4>Pulpo con parmentier de patata</h4>
+                                <p>Con ají amarillo y sobrasada ibérica.</p>
+                                <p class="alergenos"><strong>Alérgenos:</strong> lácteos y moluscos</p>
                             </div>
                             <span class="precio">15&nbsp;€</span>
                         </li>
                         <li class="plato">
                             <div>
-                                <h4>Lágrimas de pollo</h4>
-                                <p>Bocados de pollo acompañados de salsa barbacoa.</p>
+                                <h4>Atún rojo</h4>
+                                <p>Con yema curada y patatas paja.</p>
+                                <p class="alergenos"><strong>Alérgenos:</strong> soja, gluten, huevo y pescado</p>
                             </div>
-                            <span class="precio">10&nbsp;€</span>
+                            <span class="precio">15&nbsp;€</span>
                         </li>
                         <li class="plato">
                             <div>
-                                <h4>Berenjena a la llama</h4>
-                                <p>Berenjena a la llama con sobrasada ibérica, pipas y lascas de parmesano.</p>
+                                <h4>Tartar de atún</h4>
+                                <p class="alergenos"><strong>Alérgenos:</strong> gluten, soja, pescado y granos de sésamo</p>
                             </div>
-                            <span class="precio">11&nbsp;€</span>
-                        </li>
-                        <li class="plato">
-                            <div>
-                                <h4>Cazuela de sobrasada</h4>
-                                <p>Patatas fritas con sobrasada ibérica, huevos, parmesano y un toque de cebolla crujiente.</p>
-                            </div>
-                            <span class="precio">13&nbsp;€</span>
+                            <span class="precio">15&nbsp;€</span>
                         </li>
                         <li class="plato">
                             <div>
                                 <h4>Parpatana de atún de la Almadraba</h4>
-                                <p>Parpatana de atún servida sobre una base de titaina.</p>
+                                <p>Con base de titaina.</p>
+                                <p class="alergenos"><strong>Alérgenos:</strong> gluten, pescado, huevo, granos de sésamo, crustáceos, apio, soja, cacahuetes, moluscos, frutos de cáscara y dióxido de azufre y sulfitos</p>
                             </div>
                             <span class="precio">16&nbsp;€</span>
-                        </li>
-                        <li class="plato">
-                            <div>
-                                <h4>Buñuelos de bacalao</h4>
-                                <p>Buñuelos de bacalao acompañados de ajoaceite de membrillo, con un delicado contraste dulce.</p>
-                            </div>
-                            <span class="precio">3&nbsp;€/ud.</span>
-                        </li>
-                        <li class="plato">
-                            <div>
-                                <h4>Croquetas de pollo a l’ast</h4>
-                                <p>Croquetas con el sabor del pollo a l’ast, cremosas por dentro y crujientes por fuera.</p>
-                            </div>
-                            <span class="precio">3&nbsp;€/ud.</span>
-                        </li>
-                        <li class="plato">
-                            <div>
-                                <h4>Torreznos de Soria</h4>
-                                <p>Torreznos de Soria con una corteza crujiente y un interior jugoso.</p>
-                            </div>
-                            <span class="precio">11&nbsp;€</span>
-                        </li>
-                        <li class="plato">
-                            <div>
-                                <h4>Queso de cabra</h4>
-                                <p>Queso de cabra acompañado de mermelada de higo, en un equilibrio de sabores dulces e intensos.</p>
-                            </div>
-                            <span class="precio">9,50&nbsp;€</span>
-                        </li>
-                        <li class="plato">
-                            <div>
-                                <h4>Abanico ibérico</h4>
-                                <p>Abanico ibérico con patatas, pimientos de Padrón y salsa chimichurri.</p>
-                            </div>
-                            <span class="precio">14&nbsp;€</span>
-                        </li>
-                        <li class="plato">
-                            <div>
-                                <h4>Coliflor ummayaki</h4>
-                                <p>Coliflor ummayaki con almendras y un toque fresco de lima y cilantro.</p>
-                            </div>
-                            <span class="precio">9&nbsp;€</span>
-                        </li>
-                        <li class="plato">
-                            <div>
-                                <h4>Flor de alcachofa</h4>
-                                <p>Flor de alcachofa con salsa carbonara y crujiente de jamón.</p>
-                            </div>
-                            <span class="precio">11&nbsp;€</span>
-                        </li>
-                    </ul>
-                </section>
-                <section class="categoria">
-                    <h3 id="hamburguesas" tabindex="-1">Hamburguesas</h3>
-                    <p class="disponibilidad-categoria">Solo por la noche</p>
-                    <ul class="lista-platos">
-                        <li class="plato">
-                            <div>
-                                <h4>Crispy Chicken</h4>
-                                <p>Pollo crujiente, lechuga, tomate y mahonesa.</p>
-                            </div>
-                            <span class="precio">12&nbsp;€</span>
-                        </li>
-                        <li class="plato">
-                            <div>
-                                <h4>Clásica</h4>
-                                <p>Hamburguesa de ternera, bacon, queso, cebolla morada, tomate y lechuga.</p>
-                            </div>
-                            <span class="precio">13&nbsp;€</span>
-                        </li>
-                        <li class="plato">
-                            <div>
-                                <h4>Ferrerons</h4>
-                                <p>Hamburguesa de ternera, doble cheddar, bacon, cebolla pochada y salsa Ferrerons.</p>
-                            </div>
-                            <span class="precio">13&nbsp;€</span>
-                        </li>
-                        <li class="plato">
-                            <div>
-                                <h4>Smash Burger</h4>
-                                <p>Doble burger de ternera, queso cheddar, lechuga, tomate y nuestra salsa especial.</p>
-                            </div>
-                            <span class="precio">14&nbsp;€</span>
-                        </li>
-                        <li class="plato">
-                            <div>
-                                <h4>Emily</h4>
-                                <p>Hamburguesa de ternera, brie, queso ahumado, aros de cebolla, bacon y salsa Emily.</p>
-                            </div>
-                            <span class="precio">14&nbsp;€</span>
                         </li>
                     </ul>
                 </section>
 
                 <section class="categoria">
-                    <h3 id="bocadillos" tabindex="-1">Bocadillos</h3>
-                    <p class="disponibilidad-categoria">Solo por la noche</p>
+                    <h3 id="de-la-tierra" tabindex="-1">De la tierra</h3>
                     <ul class="lista-platos">
                         <li class="plato">
                             <div>
-                                <h4>Pollo crujiente</h4>
-                                <p>Pechuga empanada, bacon, cheddar, pepinillo holandés y mahonesa chipotle.</p>
+                                <h4>Lágrimas de pollo</h4>
+                                <p class="alergenos"><strong>Alérgenos:</strong> gluten, huevo y frutos de cáscara</p>
                             </div>
-                            <span class="precio">8&nbsp;€</span>
+                            <span class="precio">11&nbsp;€</span>
                         </li>
                         <li class="plato">
                             <div>
-                                <h4>De la casa</h4>
-                                <p>Lomo, ajos tiernos, jamón a la plancha y mahonesa.</p>
+                                <h4>Berenjena a la llama</h4>
+                                <p>Con sobrasada ibérica, crema de queso mahón y cacahuete garrapiñado.</p>
+                                <p class="alergenos"><strong>Alérgenos:</strong> lácteos, cacahuetes y frutos de cáscara</p>
                             </div>
-                            <span class="precio">7&nbsp;€</span>
+                            <span class="precio">11&nbsp;€</span>
                         </li>
                         <li class="plato">
                             <div>
-                                <h4>Briescada</h4>
-                                <p>Ternera, jamón, cebolla frita y queso brie.</p>
+                                <h4>Pato laqueado</h4>
+                                <p>Con parmentier, nabo daikon encurtido y puerro crujiente.</p>
+                                <p class="alergenos"><strong>Alérgenos:</strong> gluten, lácteos, soja, cacahuetes y frutos de cáscara</p>
                             </div>
-                            <span class="precio">8&nbsp;€</span>
+                            <span class="precio">12&nbsp;€</span>
                         </li>
                         <li class="plato">
                             <div>
-                                <h4>Bocadillo del mes</h4>
-                                <p>Consulta nuestra propuesta del mes.</p>
+                                <h4>Cazuela de patata</h4>
+                                <p>Con sobrasada ibérica, huevos, parmesano, puntilla y maíz tostado.</p>
+                                <p class="alergenos"><strong>Alérgenos:</strong> gluten, huevo y lácteos</p>
                             </div>
-                            <span class="precio">Consultar</span>
+                            <span class="precio">13&nbsp;€</span>
+                        </li>
+                        <li class="plato">
+                            <div>
+                                <h4>Flor de alcachofa</h4>
+                                <p>Con salsa carbonara y crujiente de jamón.</p>
+                                <p class="alergenos"><strong>Alérgenos:</strong> huevo y lácteos</p>
+                            </div>
+                            <span class="precio">11&nbsp;€</span>
+                        </li>
+                        <li class="plato">
+                            <div>
+                                <h4>Coliflor ummayaki</h4>
+                                <p>Con almendras, lima y cilantro.</p>
+                                <p class="alergenos"><strong>Alérgenos:</strong> gluten, soja, granos de sésamo, dióxido de azufre y sulfitos y frutos de cáscara</p>
+                            </div>
+                            <span class="precio">10&nbsp;€</span>
+                        </li>
+                        <li class="plato">
+                            <div>
+                                <h4>Ribs de mazorca</h4>
+                                <p>Con mantequilla de miso, parmesano y salsa tártara.</p>
+                                <p class="alergenos"><strong>Alérgenos:</strong> huevo, lácteos, mostaza, soja y dióxido de azufre y sulfitos</p>
+                            </div>
+                            <span class="precio">9&nbsp;€</span>
+                        </li>
+                        <li class="plato">
+                            <div>
+                                <h4>Abanico ibérico</h4>
+                                <p>Con patatas y chimichurri.</p>
+                                <p class="alergenos"><strong>Alérgenos:</strong> gluten, cacahuetes y apio</p>
+                            </div>
+                            <span class="precio">15&nbsp;€</span>
+                        </li>
+                    </ul>
+                </section>
+
+                <section class="categoria">
+                    <h3 id="ensaladas" tabindex="-1">Ensaladas</h3>
+                    <ul class="lista-platos">
+                        <li class="plato">
+                            <div>
+                                <h4>César</h4>
+                                <p>Variado de hoja verde, pollo crujiente, cebolla frita, parmesano y salsa césar.</p>
+                                <p class="alergenos"><strong>Alérgenos:</strong> gluten, huevo, frutos de cáscara, lácteos, mostaza y pescado</p>
+                            </div>
+                            <span class="precio">11&nbsp;€</span>
+                        </li>
+                        <li class="plato">
+                            <div>
+                                <h4>Cabra</h4>
+                                <p>Variado de hoja verde, queso de cabra templado, cherry, nueces y vinagreta de frutos rojos ahumada.</p>
+                                <p class="alergenos"><strong>Alérgenos:</strong> soja, lácteos y frutos de cáscara</p>
+                            </div>
+                            <span class="precio">14&nbsp;€</span>
+                        </li>
+                        <li class="plato">
+                            <div>
+                                <h4>Pimiento rojo</h4>
+                                <p>Tomate, pimiento rojo asado, cebolla tierna, alcaparrones, oliva negra y ventresca de atún.</p>
+                                <p class="alergenos"><strong>Alérgenos:</strong> pescado</p>
+                            </div>
+                            <span class="precio">11&nbsp;€</span>
+                        </li>
+                    </ul>
+                </section>
+
+                <section class="categoria">
+                    <h3 id="arroces" tabindex="-1">Arroces</h3>
+                    <p class="disponibilidad-categoria">Solo al mediodía. Todos los arroces se sirven en paella o melosos.</p>
+                    <ul class="lista-platos">
+                        <li class="plato">
+                            <div>
+                                <h4>Paella valenciana</h4>
+                                <p>Por encargo.</p>
+                                <p class="alergenos">Sin alérgenos</p>
+                            </div>
+                            <span class="precio">16&nbsp;€</span>
+                        </li>
+                        <li class="plato">
+                            <div>
+                                <h4>Arroz del señoret</h4>
+                                <p class="alergenos"><strong>Alérgenos:</strong> crustáceos y moluscos</p>
+                            </div>
+                            <span class="precio">15&nbsp;€</span>
+                        </li>
+                        <li class="plato">
+                            <div>
+                                <h4>Fideuá</h4>
+                                <p class="alergenos"><strong>Alérgenos:</strong> gluten, crustáceos y moluscos</p>
+                            </div>
+                            <span class="precio">15&nbsp;€</span>
+                        </li>
+                        <li class="plato">
+                            <div>
+                                <h4>Arroz de cangrejo y gambas</h4>
+                                <p class="alergenos"><strong>Alérgenos:</strong> crustáceos</p>
+                            </div>
+                            <span class="precio">15&nbsp;€</span>
+                        </li>
+                        <li class="plato">
+                            <div>
+                                <h4>Arroz de sepia sucia y blanquet</h4>
+                                <p class="alergenos"><strong>Alérgenos:</strong> moluscos</p>
+                            </div>
+                            <span class="precio">15&nbsp;€</span>
+                        </li>
+                        <li class="plato">
+                            <div>
+                                <h4>Arroz de chipirón, ajos tiernos y all i oli de ajo asado</h4>
+                                <p class="alergenos"><strong>Alérgenos:</strong> huevo y moluscos</p>
+                            </div>
+                            <span class="precio">16&nbsp;€</span>
+                        </li>
+                        <li class="plato">
+                            <div>
+                                <h4>Arroz negro de pulpo y sobrasada</h4>
+                                <p class="alergenos"><strong>Alérgenos:</strong> crustáceos, pescado, moluscos, lácteos, soja y apio</p>
+                            </div>
+                            <span class="precio">15&nbsp;€</span>
+                        </li>
+                        <li class="plato">
+                            <div>
+                                <h4>Arroz de secreto ibérico y boletus</h4>
+                                <p class="alergenos">Sin alérgenos</p>
+                            </div>
+                            <span class="precio">15&nbsp;€</span>
+                        </li>
+                        <li class="plato">
+                            <div>
+                                <h4>Arroz de costillas, pelota y trompeta negra</h4>
+                                <p class="alergenos"><strong>Alérgenos:</strong> dióxido de azufre y sulfitos</p>
+                            </div>
+                            <span class="precio">16&nbsp;€</span>
+                        </li>
+                        <li class="plato">
+                            <div>
+                                <h4>Arroz de pato, foie y setas shiitake</h4>
+                                <p class="alergenos">Sin alérgenos</p>
+                            </div>
+                            <span class="precio">20&nbsp;€</span>
+                        </li>
+                        <li class="plato">
+                            <div>
+                                <h4>Arroz de bogavante</h4>
+                                <p class="alergenos"><strong>Alérgenos:</strong> crustáceos</p>
+                            </div>
+                            <span class="precio">20&nbsp;€</span>
                         </li>
                     </ul>
                 </section>
@@ -331,114 +386,53 @@
                     <ul class="lista-platos">
                         <li class="plato">
                             <div>
-                                <h4>Cachopo de ternera</h4>
-                            </div>
-                            <span class="precio">16&nbsp;€</span>
-                        </li>
-                        <li class="plato">
-                            <div>
-                                <h4>Entrecot</h4>
-                            </div>
-                            <span class="precio">18&nbsp;€</span>
-                        </li>
-                        <li class="plato">
-                            <div>
-                                <h4>Atún a la plancha</h4>
-                            </div>
-                            <span class="precio">17&nbsp;€</span>
-                        </li>
-                        <li class="plato">
-                            <div>
-                                <h4>Chuleta de cordero lechal</h4>
-                            </div>
-                            <span class="precio">17&nbsp;€</span>
-                        </li>
-                        <li class="plato">
-                            <div>
-                                <h4>Lasaña</h4>
+                                <h4>Lasaña boloñesa</h4>
+                                <p class="alergenos"><strong>Alérgenos:</strong> gluten, lácteos y dióxido de azufre y sulfitos</p>
                             </div>
                             <span class="precio">15&nbsp;€</span>
                         </li>
                         <li class="plato">
                             <div>
+                                <h4>Lasaña de espinacas, calabaza y leche de coco</h4>
+                                <p class="alergenos"><strong>Alérgenos:</strong> gluten</p>
+                            </div>
+                            <span class="precio">15&nbsp;€</span>
+                        </li>
+                        <li class="plato">
+                            <div>
+                                <h4>Atún a la plancha</h4>
+                                <p class="alergenos"><strong>Alérgenos:</strong> pescado</p>
+                            </div>
+                            <span class="precio">17&nbsp;€</span>
+                        </li>
+                        <li class="plato">
+                            <div>
+                                <h4>Cachopo de ternera</h4>
+                                <p class="alergenos"><strong>Alérgenos:</strong> gluten y lácteos</p>
+                            </div>
+                            <span class="precio">17&nbsp;€</span>
+                        </li>
+                        <li class="plato">
+                            <div>
+                                <h4>Chuleta de cordero</h4>
+                                <p class="alergenos">Sin alérgenos</p>
+                            </div>
+                            <span class="precio">17&nbsp;€</span>
+                        </li>
+                        <li class="plato">
+                            <div>
+                                <h4>Entrecot</h4>
+                                <p class="alergenos">Sin alérgenos</p>
+                            </div>
+                            <span class="precio">18&nbsp;€</span>
+                        </li>
+                        <li class="plato">
+                            <div>
                                 <h4>Costilla melosa de ternera</h4>
                                 <p>500 g aproximadamente.</p>
+                                <p class="alergenos"><strong>Alérgenos:</strong> dióxido de azufre y sulfitos</p>
                             </div>
                             <span class="precio">20&nbsp;€</span>
-                        </li>
-                    </ul>
-                </section>
-
-                <section class="categoria">
-                    <h3 id="arroces" tabindex="-1">Arroces</h3>
-                    <p class="disponibilidad-categoria">Solo al mediodía</p>
-                    <ul class="lista-platos">
-                        <li class="plato">
-                            <div>
-                                <h4>Paella valenciana</h4>
-                                <p>Por encargo.</p>
-                            </div>
-                            <span class="precio">14&nbsp;€/ración</span>
-                        </li>
-                        <li class="plato">
-                            <div>
-                                <h4>Paella o meloso de secreto ibérico y boletus</h4>
-                            </div>
-                            <span class="precio">15&nbsp;€/ración</span>
-                        </li>
-                        <li class="plato">
-                            <div>
-                                <h4>Arroz a banda</h4>
-                            </div>
-                            <span class="precio">14&nbsp;€/ración</span>
-                        </li>
-                        <li class="plato">
-                            <div>
-                                <h4>Arroz negro</h4>
-                            </div>
-                            <span class="precio">14&nbsp;€/ración</span>
-                        </li>
-                        <li class="plato">
-                            <div>
-                                <h4>Fideuà de gamba alistada y sepia sucia</h4>
-                            </div>
-                            <span class="precio">16&nbsp;€/ración</span>
-                        </li>
-                        <li class="plato">
-                            <div>
-                                <h4>Paella de verdura</h4>
-                            </div>
-                            <span class="precio">12&nbsp;€/ración</span>
-                        </li>
-                        <li class="plato">
-                            <div>
-                                <h4>Paella de marisco</h4>
-                            </div>
-                            <span class="precio">17&nbsp;€/ración</span>
-                        </li>
-                        <li class="plato">
-                            <div>
-                                <h4>Rossejat de sepia sucia y gambas</h4>
-                            </div>
-                            <span class="precio">14&nbsp;€/ración</span>
-                        </li>
-                        <li class="plato">
-                            <div>
-                                <h4>Paella o meloso de bogavante</h4>
-                            </div>
-                            <span class="precio">20&nbsp;€/ración</span>
-                        </li>
-                        <li class="plato">
-                            <div>
-                                <h4>Meloso de cangrejo y gambas</h4>
-                            </div>
-                            <span class="precio">15&nbsp;€/ración</span>
-                        </li>
-                        <li class="plato">
-                            <div>
-                                <h4>Arroz al horno en paella</h4>
-                            </div>
-                            <span class="precio">14&nbsp;€/ración</span>
                         </li>
                     </ul>
                 </section>
@@ -448,31 +442,488 @@
                     <ul class="lista-platos">
                         <li class="plato">
                             <div>
-                                <h4>Coulant de chocolate</h4>
+                                <h4>Flan de la suegra</h4>
+                                <p>Con helado de vainilla.</p>
+                                <p class="alergenos"><strong>Alérgenos:</strong> huevo y lácteos</p>
                             </div>
                             <span class="precio">6&nbsp;€</span>
                         </li>
                         <li class="plato">
                             <div>
                                 <h4>Torrija de brioche con helado</h4>
+                                <p class="alergenos"><strong>Alérgenos:</strong> gluten, huevo y lácteos</p>
                             </div>
                             <span class="precio">7&nbsp;€</span>
                         </li>
                         <li class="plato">
                             <div>
-                                <h4>Tartas</h4>
-                            </div>
-                            <span class="precio">5,50&nbsp;€</span>
-                        </li>
-                        <li class="plato">
-                            <div>
-                                <h4>Flan de la suegra con helado</h4>
+                                <h4>Coulant de chocolate</h4>
+                                <p class="alergenos"><strong>Alérgenos:</strong> gluten, huevo y lácteos</p>
                             </div>
                             <span class="precio">6&nbsp;€</span>
                         </li>
                         <li class="plato">
                             <div>
-                                <h4>Tartas especiales</h4>
+                                <h4>Tarta de queso</h4>
+                                <p class="alergenos"><strong>Alérgenos:</strong> huevo y lácteos</p>
+                            </div>
+                            <span class="precio">7&nbsp;€</span>
+                        </li>
+                        <li class="plato">
+                            <div>
+                                <h4>Tarta de queso y Lotus</h4>
+                                <p class="alergenos"><strong>Alérgenos:</strong> gluten, huevo y lácteos</p>
+                            </div>
+                            <span class="precio">7&nbsp;€</span>
+                        </li>
+                    </ul>
+                </section>
+            </section>
+
+            <section id="carta-noche" class="panel-carta" aria-labelledby="titulo-carta-noche">
+                <h2 id="titulo-carta-noche" tabindex="-1">Carta de noche</h2>
+                <a class="boton-accion volver-cartas" href="#opciones">Ver todas las cartas y menús</a>
+                <nav class="indice-carta" aria-label="Categorías de la carta de noche">
+                    <a class="boton-accion" href="#para-empezar-noche">Para empezar y compartir</a>
+                    <a class="boton-accion" href="#del-mar-noche">Del mar</a>
+                    <a class="boton-accion" href="#de-la-tierra-noche">De la tierra</a>
+                    <a class="boton-accion" href="#ensaladas-noche">Ensaladas</a>
+                    <a class="boton-accion" href="#hamburguesas">Hamburguesas</a>
+                    <a class="boton-accion" href="#bocadillos">Bocatas</a>
+                    <a class="boton-accion" href="#al-plato-noche">Al plato</a>
+                    <a class="boton-accion" href="#postres-noche">Postres</a>
+                </nav>
+
+                <section class="categoria">
+                    <h3 id="para-empezar-noche" tabindex="-1">Para empezar y compartir</h3>
+                    <ul class="lista-platos">
+                        <li class="plato">
+                            <div>
+                                <h4>Pan con mantequilla ahumada</h4>
+                                <p class="alergenos"><strong>Alérgenos:</strong> gluten y lácteos</p>
+                            </div>
+                            <span class="precio">1,50&nbsp;€ / ud.</span>
+                        </li>
+                        <li class="plato">
+                            <div>
+                                <h4>Nuestras bravas</h4>
+                                <p class="alergenos"><strong>Alérgenos:</strong> gluten y huevo</p>
+                            </div>
+                            <span class="precio">7&nbsp;€</span>
+                        </li>
+                        <li class="plato">
+                            <div>
+                                <h4>Ensaladilla de encurtido</h4>
+                                <p>Con ventresca y mahonesa de piparra.</p>
+                                <p class="alergenos"><strong>Alérgenos:</strong> gluten, pescado y huevo</p>
+                            </div>
+                            <span class="precio">10&nbsp;€</span>
+                        </li>
+                        <li class="plato">
+                            <div>
+                                <h4>Croqueta de pollo a l’ast</h4>
+                                <p class="alergenos"><strong>Alérgenos:</strong> gluten, huevo y dióxido de azufre y sulfitos</p>
+                            </div>
+                            <span class="precio">3&nbsp;€ / ud.</span>
+                        </li>
+                        <li class="plato">
+                            <div>
+                                <h4>Croqueta de puchero</h4>
+                                <p class="alergenos"><strong>Alérgenos:</strong> gluten, huevo y apio</p>
+                            </div>
+                            <span class="precio">3&nbsp;€ / ud.</span>
+                        </li>
+                        <li class="plato">
+                            <div>
+                                <h4>Buñuelo de bacalao</h4>
+                                <p>Con ajoaceite de ajo asado.</p>
+                                <p class="alergenos"><strong>Alérgenos:</strong> gluten, pescado y huevo</p>
+                            </div>
+                            <span class="precio">3&nbsp;€ / ud.</span>
+                        </li>
+                        <li class="plato">
+                            <div>
+                                <h4>Torreznos de Soria</h4>
+                                <p class="alergenos"><strong>Alérgenos:</strong> gluten</p>
+                            </div>
+                            <span class="precio">12&nbsp;€</span>
+                        </li>
+                        <li class="plato">
+                            <div>
+                                <h4>Queso de cabra</h4>
+                                <p>Con mermelada de higo.</p>
+                                <p class="alergenos"><strong>Alérgenos:</strong> gluten y lácteos</p>
+                            </div>
+                            <span class="precio">10&nbsp;€</span>
+                        </li>
+                        <li class="plato">
+                            <div>
+                                <h4>Hummus de boniato asado</h4>
+                                <p class="alergenos">Sin alérgenos</p>
+                            </div>
+                            <span class="precio">9&nbsp;€</span>
+                        </li>
+                    </ul>
+                </section>
+
+                <section class="categoria">
+                    <h3 id="del-mar-noche" tabindex="-1">Del mar</h3>
+                    <ul class="lista-platos">
+                        <li class="plato">
+                            <div>
+                                <h4>Tellinas</h4>
+                                <p class="alergenos"><strong>Alérgenos:</strong> moluscos</p>
+                            </div>
+                            <span class="precio">11&nbsp;€</span>
+                        </li>
+                        <li class="plato">
+                            <div>
+                                <h4>Sepia sucia a la plancha</h4>
+                                <p>Con mahonesa de sésamo.</p>
+                                <p class="alergenos"><strong>Alérgenos:</strong> moluscos, huevo y granos de sésamo</p>
+                            </div>
+                            <span class="precio">14&nbsp;€</span>
+                        </li>
+                        <li class="plato">
+                            <div>
+                                <h4>Ensaladilla ahumada de pulpo</h4>
+                                <p>Con tortita de camarón.</p>
+                                <p class="alergenos"><strong>Alérgenos:</strong> gluten, moluscos, huevo, pescado, soja, crustáceos, dióxido de azufre y sulfitos, lácteos, granos de sésamo y mostaza</p>
+                            </div>
+                            <span class="precio">12&nbsp;€</span>
+                        </li>
+                        <li class="plato">
+                            <div>
+                                <h4>Pulpo con parmentier de patata</h4>
+                                <p>Con ají amarillo y sobrasada ibérica.</p>
+                                <p class="alergenos"><strong>Alérgenos:</strong> lácteos y moluscos</p>
+                            </div>
+                            <span class="precio">15&nbsp;€</span>
+                        </li>
+                        <li class="plato">
+                            <div>
+                                <h4>Atún rojo</h4>
+                                <p>Con yema curada y patatas paja.</p>
+                                <p class="alergenos"><strong>Alérgenos:</strong> soja, gluten, huevo y pescado</p>
+                            </div>
+                            <span class="precio">15&nbsp;€</span>
+                        </li>
+                        <li class="plato">
+                            <div>
+                                <h4>Tartar de atún</h4>
+                                <p class="alergenos"><strong>Alérgenos:</strong> gluten, soja, pescado y granos de sésamo</p>
+                            </div>
+                            <span class="precio">15&nbsp;€</span>
+                        </li>
+                        <li class="plato">
+                            <div>
+                                <h4>Parpatana de atún de la Almadraba</h4>
+                                <p>Con base de titaina.</p>
+                                <p class="alergenos"><strong>Alérgenos:</strong> gluten, pescado, huevo, granos de sésamo, crustáceos, apio, soja, cacahuetes, moluscos, frutos de cáscara y dióxido de azufre y sulfitos</p>
+                            </div>
+                            <span class="precio">16&nbsp;€</span>
+                        </li>
+                    </ul>
+                </section>
+
+                <section class="categoria">
+                    <h3 id="de-la-tierra-noche" tabindex="-1">De la tierra</h3>
+                    <ul class="lista-platos">
+                        <li class="plato">
+                            <div>
+                                <h4>Lágrimas de pollo</h4>
+                                <p class="alergenos"><strong>Alérgenos:</strong> gluten, huevo y frutos de cáscara</p>
+                            </div>
+                            <span class="precio">11&nbsp;€</span>
+                        </li>
+                        <li class="plato">
+                            <div>
+                                <h4>Berenjena a la llama</h4>
+                                <p>Con sobrasada ibérica, crema de queso mahón y cacahuete garrapiñado.</p>
+                                <p class="alergenos"><strong>Alérgenos:</strong> lácteos, cacahuetes y frutos de cáscara</p>
+                            </div>
+                            <span class="precio">11&nbsp;€</span>
+                        </li>
+                        <li class="plato">
+                            <div>
+                                <h4>Pato laqueado</h4>
+                                <p>Con parmentier, nabo daikon encurtido y puerro crujiente.</p>
+                                <p class="alergenos"><strong>Alérgenos:</strong> gluten, lácteos, soja, cacahuetes y frutos de cáscara</p>
+                            </div>
+                            <span class="precio">12&nbsp;€</span>
+                        </li>
+                        <li class="plato">
+                            <div>
+                                <h4>Cazuela de patata</h4>
+                                <p>Con sobrasada ibérica, huevos, parmesano, puntilla y maíz tostado.</p>
+                                <p class="alergenos"><strong>Alérgenos:</strong> gluten, huevo y lácteos</p>
+                            </div>
+                            <span class="precio">13&nbsp;€</span>
+                        </li>
+                        <li class="plato">
+                            <div>
+                                <h4>Flor de alcachofa</h4>
+                                <p>Con salsa carbonara y crujiente de jamón.</p>
+                                <p class="alergenos"><strong>Alérgenos:</strong> huevo y lácteos</p>
+                            </div>
+                            <span class="precio">11&nbsp;€</span>
+                        </li>
+                        <li class="plato">
+                            <div>
+                                <h4>Coliflor ummayaki</h4>
+                                <p>Con almendras, lima y cilantro.</p>
+                                <p class="alergenos"><strong>Alérgenos:</strong> gluten, soja, granos de sésamo, dióxido de azufre y sulfitos y frutos de cáscara</p>
+                            </div>
+                            <span class="precio">10&nbsp;€</span>
+                        </li>
+                        <li class="plato">
+                            <div>
+                                <h4>Ribs de mazorca</h4>
+                                <p>Con mantequilla de miso, parmesano y salsa tártara.</p>
+                                <p class="alergenos"><strong>Alérgenos:</strong> huevo, lácteos, mostaza, soja y dióxido de azufre y sulfitos</p>
+                            </div>
+                            <span class="precio">9&nbsp;€</span>
+                        </li>
+                        <li class="plato">
+                            <div>
+                                <h4>Abanico ibérico</h4>
+                                <p>Con patatas y chimichurri.</p>
+                                <p class="alergenos"><strong>Alérgenos:</strong> gluten, cacahuetes y apio</p>
+                            </div>
+                            <span class="precio">15&nbsp;€</span>
+                        </li>
+                    </ul>
+                </section>
+
+                <section class="categoria">
+                    <h3 id="ensaladas-noche" tabindex="-1">Ensaladas</h3>
+                    <ul class="lista-platos">
+                        <li class="plato">
+                            <div>
+                                <h4>César</h4>
+                                <p>Variado de hoja verde, pollo crujiente, cebolla frita, parmesano y salsa césar.</p>
+                                <p class="alergenos"><strong>Alérgenos:</strong> gluten, huevo, frutos de cáscara, lácteos, mostaza y pescado</p>
+                            </div>
+                            <span class="precio">11&nbsp;€</span>
+                        </li>
+                        <li class="plato">
+                            <div>
+                                <h4>Cabra</h4>
+                                <p>Variado de hoja verde, queso de cabra templado, cherry, nueces y vinagreta de frutos rojos ahumada.</p>
+                                <p class="alergenos"><strong>Alérgenos:</strong> soja, lácteos y frutos de cáscara</p>
+                            </div>
+                            <span class="precio">14&nbsp;€</span>
+                        </li>
+                        <li class="plato">
+                            <div>
+                                <h4>Pimiento rojo</h4>
+                                <p>Tomate, pimiento rojo asado, cebolla tierna, alcaparrones, oliva negra y ventresca de atún.</p>
+                                <p class="alergenos"><strong>Alérgenos:</strong> pescado</p>
+                            </div>
+                            <span class="precio">11&nbsp;€</span>
+                        </li>
+                    </ul>
+                </section>
+
+                <section class="categoria">
+                    <h3 id="hamburguesas" tabindex="-1">Hamburguesas</h3>
+                    <ul class="lista-platos">
+                        <li class="plato">
+                            <div>
+                                <h4>Clásica</h4>
+                                <p>Hamburguesa de ternera, bacon, queso, cebolla morada, tomate y lechuga.</p>
+                                <p class="alergenos"><strong>Alérgenos:</strong> gluten y lácteos</p>
+                            </div>
+                            <span class="precio">14&nbsp;€</span>
+                        </li>
+                        <li class="plato">
+                            <div>
+                                <h4>Crispy Chicken</h4>
+                                <p>Pollo crujiente, lechuga, tomate y mahonesa.</p>
+                                <p class="alergenos"><strong>Alérgenos:</strong> gluten, huevo, lácteos, soja y apio</p>
+                            </div>
+                            <span class="precio">13&nbsp;€</span>
+                        </li>
+                        <li class="plato">
+                            <div>
+                                <h4>Ferrerons</h4>
+                                <p>Hamburguesa de ternera, doble cheddar, bacon, cebolla pochada y salsa Ferrerons.</p>
+                                <p class="alergenos"><strong>Alérgenos:</strong> gluten, lácteos, soja y mostaza</p>
+                            </div>
+                            <span class="precio">14&nbsp;€</span>
+                        </li>
+                        <li class="plato">
+                            <div>
+                                <h4>Emily</h4>
+                                <p>Hamburguesa de ternera, brie, queso ahumado, aros de cebolla, bacon y salsa Emily.</p>
+                                <p class="alergenos"><strong>Alérgenos:</strong> gluten, huevo, lácteos, pescado, granos de sésamo y soja</p>
+                            </div>
+                            <span class="precio">13&nbsp;€</span>
+                        </li>
+                        <li class="plato">
+                            <div>
+                                <h4>Smash Burguer</h4>
+                                <p>Doble burguer de ternera, queso cheddar, lechuga, tomate y nuestra salsa especial.</p>
+                                <p class="alergenos"><strong>Alérgenos:</strong> gluten, huevo, lácteos y mostaza</p>
+                            </div>
+                            <span class="precio">15&nbsp;€</span>
+                        </li>
+                        <li class="plato">
+                            <div>
+                                <h4>Trufada</h4>
+                                <p>Pollo crujiente, bacon, parmesano y mahonesa de trufa.</p>
+                                <p class="alergenos"><strong>Alérgenos:</strong> gluten, huevo, lácteos, soja y apio</p>
+                            </div>
+                            <span class="precio">14&nbsp;€</span>
+                        </li>
+                    </ul>
+                </section>
+
+                <section class="categoria">
+                    <h3 id="bocadillos" tabindex="-1">Bocatas</h3>
+                    <ul class="lista-platos">
+                        <li class="plato">
+                            <div>
+                                <h4>De la casa</h4>
+                                <p>Lomo, ajos tiernos, jamón a la plancha y mahonesa.</p>
+                                <p class="alergenos"><strong>Alérgenos:</strong> gluten, huevo y lácteos</p>
+                            </div>
+                            <span class="precio">7&nbsp;€</span>
+                        </li>
+                        <li class="plato">
+                            <div>
+                                <h4>Berenjena</h4>
+                                <p>Berenjena a la llama, lacón, queso mahón y cebolla encurtida.</p>
+                                <p class="alergenos"><strong>Alérgenos:</strong> gluten y lácteos</p>
+                            </div>
+                            <span class="precio">8&nbsp;€</span>
+                        </li>
+                        <li class="plato">
+                            <div>
+                                <h4>Briescada</h4>
+                                <p>Ternera, jamón, cebolla frita y queso brie.</p>
+                                <p class="alergenos"><strong>Alérgenos:</strong> gluten y lácteos</p>
+                            </div>
+                            <span class="precio">8&nbsp;€</span>
+                        </li>
+                        <li class="plato">
+                            <div>
+                                <h4>Lomo especial</h4>
+                                <p>Lomo, jamón a la plancha, queso brie, mostaza y miel.</p>
+                                <p class="alergenos"><strong>Alérgenos:</strong> gluten, lácteos y mostaza</p>
+                            </div>
+                            <span class="precio">8&nbsp;€</span>
+                        </li>
+                        <li class="plato">
+                            <div>
+                                <h4>Pollo crujiente</h4>
+                                <p>Pechuga empanada, bacon, cheddar, pepinillo holandés y mahonesa chipotle.</p>
+                                <p class="alergenos"><strong>Alérgenos:</strong> gluten, huevo, soja y dióxido de azufre y sulfitos</p>
+                            </div>
+                            <span class="precio">8&nbsp;€</span>
+                        </li>
+                        <li class="plato">
+                            <div>
+                                <h4>Bocadillo del mes</h4>
+                                <p class="alergenos"><strong>Alérgenos:</strong> gluten</p>
+                            </div>
+                            <span class="precio">9&nbsp;€ (habitual)</span>
+                        </li>
+                    </ul>
+                </section>
+
+                <section class="categoria">
+                    <h3 id="al-plato-noche" tabindex="-1">Al plato</h3>
+                    <ul class="lista-platos">
+                        <li class="plato">
+                            <div>
+                                <h4>Lasaña boloñesa</h4>
+                                <p class="alergenos"><strong>Alérgenos:</strong> gluten, lácteos y dióxido de azufre y sulfitos</p>
+                            </div>
+                            <span class="precio">15&nbsp;€</span>
+                        </li>
+                        <li class="plato">
+                            <div>
+                                <h4>Lasaña de espinacas, calabaza y leche de coco</h4>
+                                <p class="alergenos"><strong>Alérgenos:</strong> gluten</p>
+                            </div>
+                            <span class="precio">15&nbsp;€</span>
+                        </li>
+                        <li class="plato">
+                            <div>
+                                <h4>Atún a la plancha</h4>
+                                <p class="alergenos"><strong>Alérgenos:</strong> pescado</p>
+                            </div>
+                            <span class="precio">17&nbsp;€</span>
+                        </li>
+                        <li class="plato">
+                            <div>
+                                <h4>Cachopo de ternera</h4>
+                                <p class="alergenos"><strong>Alérgenos:</strong> gluten y lácteos</p>
+                            </div>
+                            <span class="precio">17&nbsp;€</span>
+                        </li>
+                        <li class="plato">
+                            <div>
+                                <h4>Chuleta de cordero</h4>
+                                <p class="alergenos">Sin alérgenos</p>
+                            </div>
+                            <span class="precio">17&nbsp;€</span>
+                        </li>
+                        <li class="plato">
+                            <div>
+                                <h4>Entrecot</h4>
+                                <p class="alergenos">Sin alérgenos</p>
+                            </div>
+                            <span class="precio">18&nbsp;€</span>
+                        </li>
+                        <li class="plato">
+                            <div>
+                                <h4>Costilla melosa de ternera</h4>
+                                <p>500 g aproximadamente.</p>
+                                <p class="alergenos"><strong>Alérgenos:</strong> dióxido de azufre y sulfitos</p>
+                            </div>
+                            <span class="precio">20&nbsp;€</span>
+                        </li>
+                    </ul>
+                </section>
+
+                <section class="categoria">
+                    <h3 id="postres-noche" tabindex="-1">Postres</h3>
+                    <ul class="lista-platos">
+                        <li class="plato">
+                            <div>
+                                <h4>Flan de la suegra</h4>
+                                <p>Con helado de vainilla.</p>
+                                <p class="alergenos"><strong>Alérgenos:</strong> huevo y lácteos</p>
+                            </div>
+                            <span class="precio">6&nbsp;€</span>
+                        </li>
+                        <li class="plato">
+                            <div>
+                                <h4>Torrija de brioche con helado</h4>
+                                <p class="alergenos"><strong>Alérgenos:</strong> gluten, huevo y lácteos</p>
+                            </div>
+                            <span class="precio">7&nbsp;€</span>
+                        </li>
+                        <li class="plato">
+                            <div>
+                                <h4>Coulant de chocolate</h4>
+                                <p class="alergenos"><strong>Alérgenos:</strong> gluten, huevo y lácteos</p>
+                            </div>
+                            <span class="precio">6&nbsp;€</span>
+                        </li>
+                        <li class="plato">
+                            <div>
+                                <h4>Tarta de queso</h4>
+                                <p class="alergenos"><strong>Alérgenos:</strong> huevo y lácteos</p>
+                            </div>
+                            <span class="precio">7&nbsp;€</span>
+                        </li>
+                        <li class="plato">
+                            <div>
+                                <h4>Tarta de queso y Lotus</h4>
+                                <p class="alergenos"><strong>Alérgenos:</strong> gluten, huevo y lácteos</p>
                             </div>
                             <span class="precio">7&nbsp;€</span>
                         </li>
@@ -888,11 +1339,11 @@
             <section id="menus-de-grupo" class="panel-carta" aria-labelledby="titulo-grupo">
                 <h2 id="titulo-grupo" tabindex="-1">Menús de grupo</h2>
                 <a class="boton-accion volver-cartas" href="#opciones">Ver todas las cartas y menús</a>
-                <p class="condiciones-menu">A partir de 4 personas</p>
                 <nav class="tarjetas-carta" aria-label="Elige un menú de grupo">
-                    <a href="#menu-bocatas"><strong>Menú bocatas</strong><span>23 € por persona</span></a>
+                    <a href="#menu-bocatas"><strong>Menú bocadillos</strong><span>23 € por persona</span></a>
                     <a href="#menu-degustacion"><strong>Menú degustación</strong><span>30 € por persona</span></a>
                     <a href="#menu-fin-de-semana"><strong>Menú fin de semana</strong><span>27 € por persona sin bebida<br>33 € por persona con barra libre</span></a>
+                    <a href="#menu-especial"><strong>Menú para eventos especiales</strong><span>35 € por persona</span></a>
                 </nav>
             </section>
 
@@ -936,7 +1387,7 @@
             </section>
 
             <section id="menu-bocatas" class="panel-carta" aria-labelledby="titulo-bocatas">
-                <h2 id="titulo-bocatas" tabindex="-1">Menú Bocatas</h2>
+                <h2 id="titulo-bocatas" tabindex="-1">Menú Bocadillos</h2>
                 <a class="boton-accion volver-cartas" href="#opciones">Ver todas las cartas y menús</a>
                 <!-- Primero qué incluye, después los precios por persona y las opciones dietéticas. -->
                 <p class="descripcion-carta">Incluye cuatro entrantes para picar y un variado de bocadillos seleccionados por el restaurante para compartir al centro. También incluye bebida (agua, cerveza, refrescos o sangría) y café. Solo disponible por la noche.</p>
@@ -948,7 +1399,7 @@
                 <section class="categoria">
                     <h3>De picar</h3>
                     <ul class="platos-menu">
-                        <li>Rabas del Cantábrico con queso feta y mahonesa cítrica</li>
+                        <li>Berenjena a la llama con sobrasada ibérica, cacahuete garrapiñado y crema de queso mahón</li>
                         <li>Queso de cabra a la plancha con mermelada de higos</li>
                         <li>Ensaladilla de encurtidos</li>
                         <li>Pollo estilo Kentucky con sweet chili</li>
@@ -967,7 +1418,7 @@
                 <h2 id="titulo-degustacion" tabindex="-1">Menú Degustación</h2>
                 <a class="boton-accion volver-cartas" href="#opciones">Ver todas las cartas y menús</a>
                 <!-- Primero qué incluye, después los precios por persona y las opciones dietéticas. -->
-                <p class="descripcion-carta">Incluye una selección de siete platos, un variado de postres de la casa, bebida (agua, cerveza, refrescos o vino de la casa) y café.</p>
+                <p class="descripcion-carta">Incluye una selección de seis platos, un variado de postres de la casa, bebida (agua, cerveza, refrescos o vino de la casa) y café.</p>
                 <div class="precios-menu">
                     <p class="precio-menu">30&nbsp;€ <span class="unidad-precio">p/p</span></p>
                 </div>
@@ -976,13 +1427,12 @@
                 <section class="categoria">
                     <h3>Platos</h3>
                     <ul class="platos-menu">
-                        <li>Berenjena a la llama con sobrasada ibérica y lascas de parmesano</li>
-                        <li>Patatas bravas</li>
+                        <li>Berenjena a la llama con sobrasada ibérica, crema de queso mahón y cacahuete garrapiñado</li>
+                        <li>Nuestras bravas</li>
                         <li>Ensaladilla de encurtidos</li>
-                        <li>Torrezno de Soria con pimientos de Padrón</li>
-                        <li>Queso de cabra a la plancha con mermelada de higo</li>
-                        <li>Lágrimas de pollo</li>
-                        <li>Abanico ibérico al chimichurri con patatas y pimientos de Padrón</li>
+                        <li>Hummus de boniato asado</li>
+                        <li>Pollo Kentucky con sweet chili</li>
+                        <li>Abanico ibérico al chimichurri con patatas</li>
                     </ul>
                 </section>
 
@@ -998,7 +1448,7 @@
                 <h2 id="titulo-fin-de-semana" tabindex="-1">Menú Fin De Semana</h2>
                 <a class="boton-accion volver-cartas" href="#opciones">Ver todas las cartas y menús</a>
                 <!-- Primero qué incluye, después los precios por persona y las opciones dietéticas. -->
-                <p class="descripcion-carta">Incluye tres tapas a elegir para toda la reserva y un plato principal, además de postre y café en las dos modalidades: con barra libre o sin bebida. Las tapas se sirven para cuatro personas o se adaptan al número de comensales. Solo disponible a medio día los fines de semana.</p>
+                <p class="descripcion-carta">Incluye tres tapas a elegir para toda la reserva y un plato principal, además de postre y café en las dos modalidades: con barra libre o sin bebida. Las tapas se sirven para cuatro personas o se adaptan al número de comensales. Solo disponible al mediodía los fines de semana.</p>
                 <div class="precios-menu">
                     <p class="precio-menu">33&nbsp;€ <span class="unidad-precio">p/p</span><span class="modalidad-precio">Con barra libre</span></p>
                     <p class="precio-menu">27&nbsp;€ <span class="unidad-precio">p/p</span><span class="modalidad-precio">Sin bebida</span></p>
@@ -1035,7 +1485,7 @@
 
                 <section class="categoria">
                     <h3>Al plato</h3>
-                    <p class="condiciones-menu">Se elegirán uno o dos arroces por reserva, con un mínimo de dos personas.</p>
+                    <p class="condiciones-menu">Si quieres arroces, se elegirán máximo dos arroces distintos por reserva, con un mínimo de dos personas para cada tipo.</p>
                     <ul class="platos-menu">
                         <li>Paella valenciana <span class="suplemento-menu">(+2&nbsp;€)</span></li>
                         <li>Arroz a banda</li>
@@ -1055,7 +1505,67 @@
                     </ul>
                 </section>
             </section>
-            <!-- Botón al final del contenido, disponible en todas las pestañas. -->
+
+            <section id="menu-especial" class="panel-carta" aria-labelledby="titulo-especial">
+                <h2 id="titulo-especial" tabindex="-1">Menú para eventos especiales</h2>
+                <a class="boton-accion volver-cartas" href="#opciones">Ver todas las cartas y menús</a>
+                <p class="descripcion-carta">Incluye entrantes, un plato a elegir, un surtido de postres caseros, bebida y café. Solo disponible al mediodía.</p>
+                <div class="precios-menu">
+                    <p class="precio-menu">35&nbsp;€ <span class="unidad-precio">por persona</span></p>
+                </div>
+                <p class="opciones-menu">Disponemos de opciones para vegetarianos y celíacos.</p>
+
+                <section class="categoria">
+                    <h3>Entrantes</h3>
+                    <ul class="platos-menu">
+                        <li>Alcachofas con jamón</li>
+                        <li>Degustación de quesos con frutas de temporada, membrillo y mermelada</li>
+                        <li>Sepia sucia a la plancha con mahonesa de sésamo</li>
+                    </ul>
+                </section>
+
+                <section class="categoria">
+                    <h3>Tapas alternativas</h3>
+                    <ul class="platos-menu">
+                        <li>Clóchina valenciana</li>
+                        <li>Ensaladilla ahumada de pulpo con tortilla de camarón</li>
+                        <li>Tellinas</li>
+                        <li>Ensalada de ventresca de atún con pimiento rojo asado y cebolla tierna</li>
+                        <li>Hummus de boniato asado</li>
+                        <li>Pollo estilo Kentucky</li>
+                        <li>Berenjena a la llama con sobrasada ibérica, cacahuete garrapiñado y crema de queso mahón</li>
+                    </ul>
+                </section>
+
+                <section class="categoria">
+                    <h3>Plato a elegir</h3>
+                    <p class="condiciones-menu">Todos los arroces se sirven en paella o melosos.</p>
+                    <ul class="platos-menu">
+                        <li>Arroz de costilla, pelota y trompeta negra <span class="suplemento-menu">(+3&nbsp;€)</span></li>
+                        <li>Arroz de cangrejo azul</li>
+                        <li>Arroz de chipirones y ajos tiernos</li>
+                        <li>Arroz de secreto ibérico, boletus y ajos tiernos</li>
+                        <li>Arroz de sepia sucia y blanquet</li>
+                        <li>Fideuá</li>
+                        <li>Arroz de bogavante <span class="suplemento-menu">(+8&nbsp;€)</span></li>
+                        <li>Arroz negro de pulpo y sobrasada</li>
+                        <li>Arroz de pato, foie y seta shiitake <span class="suplemento-menu">(+9&nbsp;€)</span></li>
+                        <li>Atún a la plancha <span class="suplemento-menu">(+4&nbsp;€)</span></li>
+                        <li>Parpatana de atún con titaina <span class="suplemento-menu">(+5&nbsp;€)</span></li>
+                        <li>Entrecot <span class="suplemento-menu">(+6&nbsp;€)</span></li>
+                        <li>Carrillada al oporto <span class="suplemento-menu">(+4&nbsp;€)</span></li>
+                    </ul>
+                </section>
+
+                <section class="categoria">
+                    <h3>Postre</h3>
+                    <ul class="platos-menu">
+                        <li>Surtido de postres caseros</li>
+                    </ul>
+                </section>
+            </section>
+
+            <!-- Volver arriba al terminar de consultar una carta o un menú. -->
             <div class="pie-carta">
                 <button type="button" class="boton-accion volver-arriba">
                     <span aria-hidden="true">↑</span> Volver arriba

@@ -1,15 +1,20 @@
 const portadaCartas = document.querySelector('main > .tarjetas-carta');
 const contenido = document.querySelector('.contenido-carta');
 const paneles = contenido.querySelectorAll('.panel-carta');
+const pieCarta = contenido.querySelector('.pie-carta');
 
 // El fragmento identifica un menú o una categoría dentro de ese menú.
 function mostrarDestino() {
     let id = location.hash.slice(1);
-    if (id === 'menus') id = 'menu-diario'; // Enlaces de la primera versión.
+    // Conserva los marcadores de las versiones anteriores de la carta.
+    if (id === 'menus') id = 'menu-diario';
+    if (id === 'tapas-frias') id = 'para-empezar';
+    if (id === 'tapas-calientes') id = 'de-la-tierra';
     const destino = document.getElementById(id);
     const panelActivo = destino?.closest('.panel-carta');
     portadaCartas.hidden = Boolean(panelActivo);
     contenido.hidden = !panelActivo;
+    pieCarta.hidden = !panelActivo?.querySelector('.categoria');
     for (const panel of paneles) panel.hidden = panel !== panelActivo;
 
     if (panelActivo) {
