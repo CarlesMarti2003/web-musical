@@ -344,7 +344,8 @@ h1 {
     font-size: clamp(40px, 6vw, 72px);
 }
 
-.introduccion-carta > p:last-child {
+.introduccion-carta > p:last-child,
+.introduccion-ubicacion > p:last-child {
     margin: 0;
     color: var(--texto-secundario);
     line-height: 1.5;
@@ -411,42 +412,59 @@ h1 {
     display: flex;
     flex-wrap: wrap;
     justify-content: center;
-    gap: 8px 12px;
-    margin-top: 20px;
-    padding: 16px;
-    border-radius: 6px;
+    gap: 8px;
+    margin-top: 16px;
 }
 
-.volver-cartas {
-    display: block;
-    width: fit-content;
-    max-width: 100%;
-    margin: 0 auto 28px;
-    text-align: center;
-}
-
-.volver-cartas,
 .indice-carta a {
+    display: inline-flex;
+    align-items: center;
+    min-height: 53px;
     padding: 11px 21px;
-    border: 1px solid #000;
+    border: 1px solid #70784e;
+    background-color: var(--color-fondo);
+    color: var(--texto-principal);
+    font-size: 1rem;
+    font-weight: 400;
+    letter-spacing: normal;
+    text-transform: uppercase;
 }
 
-.indice-carta a,
+.indice-carta a:hover,
+.indice-carta a:focus-visible,
 .volver-cartas:hover,
-.volver-cartas:focus-visible {
-    background-color: #000;
-    color: var(--color-fondo);
+.volver-cartas:focus-visible,
+.volver-arriba:hover,
+.volver-arriba:focus-visible {
+    background-color: var(--verde-suave);
+    border-color: var(--verde-oscuro);
 }
 
 .volver-cartas,
-.indice-carta a:hover,
-.indice-carta a:focus-visible {
+.volver-arriba {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: fit-content;
+    min-height: 44px;
+    margin: 0 auto 16px;
+    padding: 6px 16px;
+    border: 1px solid #70784e;
     background-color: var(--color-fondo);
-    color: #000;
+    color: var(--texto-principal);
+    font-size: 0.9375rem;
 }
 
 .categoria {
     margin: 48px 0;
+}
+
+.indice-carta + .categoria {
+    margin-top: 24px;
+}
+
+.indice-carta + .categoria > h3 {
+    margin-bottom: 16px;
 }
 
 .categoria + .categoria {
@@ -501,7 +519,9 @@ h1 {
     font-size: 20px;
 }
 
-.plato .alergenos {
+.plato .alergenos,
+.platos-menu .alergenos {
+    display: block;
     margin-top: 8px;
     color: var(--texto-secundario);
     font-size: 1rem;
@@ -587,20 +607,8 @@ h1 {
 }
 
 .volver-arriba {
-    display: inline-flex;
-    align-items: center;
-    gap: 10px;
-    padding: 14px 24px;
-    border: 1px solid var(--verde-principal);
-    background-color: var(--color-fondo);
-    color: var(--texto-principal);
+    gap: 6px;
     cursor: pointer;
-    font-size: 16px;
-}
-
-.volver-arriba:hover {
-    background-color: var(--verde-oscuro);
-    color: #ffffff;
 }
 
 @media (max-width: 700px) {
@@ -636,12 +644,6 @@ h1 {
 .introduccion-ubicacion h1 {
     margin: 0 0 20px;
     font-size: clamp(42px, 6vw, 72px);
-}
-
-.introduccion-ubicacion > p:last-child {
-    max-width: 48ch;
-    margin: 0 auto;
-    font-size: 22px;
 }
 
 /* Mapa y ficha de dirección. */
@@ -721,7 +723,6 @@ h1 {
 
 .datos-ubicacion address {
     margin-bottom: 28px;
-    font-size: 21px;
     font-style: normal;
 }
 
@@ -732,39 +733,20 @@ h1 {
     gap: 28px;
     max-width: 100%;
     padding: 15px 22px;
-    background-color: var(--verde-principal);
-    color: var(--verde-oscuro);
+    background-color: #506d54;
+    color: var(--color-fondo);
     font-size: 16px;
 }
 
-.boton-ubicacion:hover {
+.boton-ubicacion:hover,
+.boton-ubicacion:focus-visible {
     background-color: var(--verde-oscuro);
-    color: #ffffff;
 }
 
 .reseña {
     margin-bottom: 48px;
     text-align: center;
     padding: 20px;
-}
-
-.enlace-mapa {
-    margin-top: 20px;
-    color: var(--verde-oscuro);
-    font-size: 14px;
-    line-height: 1.5;
-    text-underline-offset: 4px;
-}
-
-.enlace-mapa:hover {
-    color: #111111;
-}
-
-.cierre-ubicacion {
-    margin: 32px 0 0;
-    color: var(--verde-oscuro);
-    font-size: 20px;
-    text-align: center;
 }
 
 /* Horarios de apertura. */
@@ -782,12 +764,6 @@ h1 {
 .introduccion-horario h2 { margin: 0 0 20px; font-size: 36px; }
 .introduccion-horario > p:last-child { margin: 0; }
 .tabla-horarios { width: 100%; border-collapse: collapse; }
-.tabla-horarios caption {
-    text-align: left;
-    margin-bottom: 16px;
-    color: var(--verde-oscuro);
-    font-size: 16px;
-}
 .tabla-horarios th, .tabla-horarios td {
     padding: 12px 0;
     border-bottom: 1px solid var(--color-borde);

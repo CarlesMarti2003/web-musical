@@ -20,7 +20,7 @@ function mostrarDestino() {
     if (panelActivo) {
         const titulo = destino === panelActivo ? panelActivo.querySelector('h2') : destino;
         titulo.focus({ preventScroll: true });
-        titulo.scrollIntoView();
+        destino.scrollIntoView();
     } else if (id === 'opciones') {
         document.getElementById('opciones').focus({ preventScroll: true });
         window.scrollTo(0, 0);

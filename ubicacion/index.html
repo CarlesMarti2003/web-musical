@@ -52,7 +52,7 @@
                         <button type="button" id="rechazar-mapa">Rechazar mapa</button>
                     </div>
                     <p id="estado-mapa" role="status">Mapa desactivado.</p>
-                    <noscript>Para ver la ruta, utiliza «Cómo llegar».</noscript>
+                    <noscript>Para abrir la ubicación del restaurante, utiliza «Cómo llegar».</noscript>
                 </div>
                 <template id="plantilla-mapa">
                     <iframe
@@ -84,19 +84,12 @@
                     46134 Foios, Valencia
                 </address>
 
-                <!-- Google Maps calcula la ruta desde el origen que elija el visitante. -->
                 <a class="boton-accion boton-ubicacion"
-                   href="https://www.google.com/maps/dir/?api=1&amp;destination=Restaurante%20El%20Musical%2C%20Carrer%20Antonio%20Sorl%C3%AD%206%2C%2046134%20Foios%2C%20Valencia"
+                   href="https://www.google.com/maps/search/?api=1&amp;query=Restaurante%20El%20Musical%2C%20Carrer%20Antonio%20Sorl%C3%AD%206%2C%2046134%20Foios%2C%20Valencia"
                    target="_blank" rel="noopener noreferrer">
                     Cómo llegar
                 </a>
 
-                <!-- Alternativa directa para abrir el mapa fuera de la web. -->
-                <a class="enlace-mapa"
-                   href="https://www.google.com/maps/search/?api=1&amp;query=Restaurante%20El%20Musical%2C%20Carrer%20Antonio%20Sorl%C3%AD%206%2C%2046134%20Foios%2C%20Valencia"
-                   target="_blank" rel="noopener noreferrer">
-                    Ver en Google Maps
-                </a>
             </section>
         </div>
 
@@ -107,8 +100,7 @@
                 <h2 id="titulo-horario">Nuestros horarios</h2>
                 <p>Te esperamos de lunes a domingo. Los viernes y sábados también abrimos por la noche.</p>
             </div>
-            <table class="tabla-horarios">
-                <caption>Horario de apertura del restaurante</caption>
+            <table class="tabla-horarios" aria-labelledby="titulo-horario">
                 <tbody>
                         <tr><th scope="row">Lunes</th><td><span>8:00–15:30</span></td></tr>
                         <tr><th scope="row">Martes</th><td><span>8:00–15:30</span></td></tr>
@@ -128,8 +120,6 @@
                 Déjanos una reseña
             </a>
         </div>
-
-        <p class="cierre-ubicacion">Te esperamos en El Musical.</p>
     </main>
 
     <footer class="pie-web">
@@ -138,7 +128,7 @@
                 <img class="logo-restaurante" src="../images/logo_musical.jpg" alt="" width="104" height="104" loading="lazy">
                 <div>
                     <h2>El Musical</h2>
-                    <p>Arroces y tapas para compartir.</p>
+                    <p>Te esperamos</p>
                 </div>
             </div>
 
