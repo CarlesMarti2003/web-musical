@@ -12,6 +12,7 @@
 
     <link rel="stylesheet" href="styles.css">
     <script src="navegacion.js" defer></script>
+    <script src="cocina.js" defer></script>
 </head>
 
 <body>
@@ -41,6 +42,46 @@
                 <a class="boton-accion boton-crema portada-enlace-secundario" href="ubicacion/index.html">Dónde encontrarnos</a>
             </div>
         </div>
+    </section>
+
+    <section class="cocina" aria-labelledby="titulo-cocina" aria-roledescription="carrusel">
+        <h2 id="titulo-cocina">Nuestra cocina</h2>
+        <p>Una selección de platos que refleja nuestra manera de entender la cocina, combinando tradición mediterránea y creatividad.</p>
+
+        <div class="carrusel">
+            <button type="button" class="flecha anterior" aria-label="Plato anterior" aria-controls="platos" hidden>‹</button>
+            <div id="platos" tabindex="0" role="group" aria-label="Platos destacados. Usa las flechas izquierda y derecha para desplazarte.">
+                <article>
+                    <img src="images/pato-laqueado.webp" loading="lazy" alt="Pato laqueado sobre crema con brotes verdes y láminas amarillas">
+                    <h3>Pato laqueado</h3>
+                    <p>Pato de textura jugosa y acabado caramelizado, acompañado de una delicada combinación de sabores y texturas.</p>
+                </article>
+                <article>
+                    <img class="berenjena" src="images/berenjena-llama.webp" loading="lazy" alt="Berenjena a la llama con dos salsas, brotes y cobertura crujiente">
+                    <h3>Berenjena a la llama</h3>
+                    <p>Berenjena asada a la llama, con su característico toque ahumado, salsas cremosas y un acabado crujiente.</p>
+                </article>
+                <article>
+                    <img class="tartar" src="images/tartar-atun.webp" loading="lazy" alt="Dados de atún rojo con sésamo blanco y cebollino picado">
+                    <h3>Tartar de atún</h3>
+                    <p>Atún cortado en dados, con un aliño que realza su sabor y un toque final de sésamo.</p>
+                </article>
+                <article>
+                    <img src="images/bunuelos-bacalao.webp" loading="lazy" alt="Dos buñuelos de bacalao dorados sobre una base de salsa cremosa">
+                    <h3>Buñuelos de bacalao</h3>
+                    <p>Dorados y crujientes por fuera, tiernos por dentro. Un clásico para empezar compartiendo.</p>
+                </article>
+                <article>
+                    <img src="images/parpatana-atun.webp" loading="lazy" alt="Parpatana de atún dorada sobre titaina, coronada con brotes">
+                    <h3>Parpatana de atún sobre titaina</h3>
+                    <p>Un corte jugoso de atún sobre una base de titaina valenciana, en un homenaje a nuestra cocina mediterránea.</p>
+                </article>
+            </div>
+            <button type="button" class="flecha siguiente" aria-label="Plato siguiente" aria-controls="platos" hidden>›</button>
+            <div class="indicadores"></div>
+        </div>
+
+        <a class="boton-accion boton-crema" href="carta/index.html">Ver carta</a>
     </section>
 
     <section class="presentacion" aria-labelledby="titulo-presentacion">

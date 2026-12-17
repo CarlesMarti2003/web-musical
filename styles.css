@@ -324,6 +324,126 @@ h1 {
 }
 
 
+/* Nuestra cocina */
+.cocina {
+    padding: clamp(40px, 5vw, 72px) 20px;
+    background: var(--verde-suave);
+    text-align: center;
+}
+
+.cocina h2 {
+    margin: 0 0 16px;
+    font-size: clamp(30px, 3vw, 42px);
+}
+
+.cocina > p {
+    max-width: 62ch;
+    margin: 0 auto clamp(28px, 3vw, 44px);
+    font-size: clamp(18px, 2vw, 22px);
+    color: var(--texto-secundario);
+    text-wrap: balance;
+}
+
+.carrusel {
+    display: grid;
+    grid-template-columns: 44px minmax(0, 1fr) 44px;
+    align-items: center;
+    max-width: var(--ancho-pagina);
+    margin: 0 auto 36px;
+}
+
+#platos {
+    grid-column: 2;
+    display: flex;
+    gap: 24px;
+    overflow-x: auto;
+    scroll-snap-type: x mandatory;
+    scrollbar-width: none;
+    text-align: left;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+    #platos { scroll-behavior: smooth; }
+}
+
+.cocina article {
+    flex: 0 0 calc((100% - 48px) / 3);
+    min-width: 0;
+    scroll-snap-align: start;
+}
+
+.cocina img {
+    display: block;
+    width: 100%;
+    aspect-ratio: 4 / 3;
+    object-fit: cover;
+    border-radius: 6px;
+}
+
+.cocina .berenjena { object-position: center 91%; }
+.cocina .tartar { object-position: center 68%; }
+
+.cocina h3 {
+    margin: 18px 0 8px;
+    font-size: 22px;
+    letter-spacing: 0.04em;
+}
+
+.cocina article p {
+    margin: 0;
+    font-size: 17px;
+    color: var(--texto-secundario);
+}
+
+.cocina button {
+    border: 0;
+    background: transparent;
+    padding: 0;
+    cursor: pointer;
+    height: 44px;
+    color: var(--verde-oscuro);
+}
+
+.cocina .flecha { font: 36px/1 Georgia, serif; }
+.cocina .flecha:hover { color: var(--carbon); }
+.cocina .flecha[aria-disabled="true"] { opacity: 0.3; cursor: default; }
+.cocina .indicadores { display: none; }
+.cocina :focus-visible { outline: 2px solid var(--verde-oscuro); outline-offset: 3px; }
+
+@media (max-width: 1000px) {
+    .cocina article { flex-basis: calc((100% - 24px) / 2); }
+}
+
+@media (max-width: 700px) {
+    .carrusel { display: block; margin-bottom: 16px; }
+    .cocina .flecha { display: none; }
+    #platos { gap: 16px; }
+    .cocina article { flex-basis: 86%; }
+    /* Deja que el último plato también se alinee al inicio. */
+    .cocina article:last-child { margin-right: 14%; }
+
+    .cocina .indicadores {
+        display: flex;
+        justify-content: center;
+        flex-wrap: wrap;
+        margin-top: 12px;
+    }
+
+    .indicadores button { width: 32px; }
+    .indicadores button::before {
+        content: "";
+        display: block;
+        margin: auto;
+        width: 8px;
+        height: 8px;
+        border-radius: 50%;
+        background: var(--verde-principal);
+    }
+
+    .indicadores [aria-current="true"]::before { background: var(--verde-oscuro); }
+}
+
+
 /* ===== 4. Carta, vinos y menús ===== */
 
 .pagina-carta { scroll-padding-top: calc(var(--alto-barra) + 24px); }
